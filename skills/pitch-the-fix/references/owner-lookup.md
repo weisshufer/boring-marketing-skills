@@ -1,45 +1,41 @@
-# Finding the owner and a real address
+# Finding the owner and a real postal address (DACH)
 
-Load at Phase 3. Facts last checked 2026-11-13; registries and tools change their pages, so if a source below stops showing what it says, note it and move to the next one.
+Load at Phase 3. Written 2026-12-10 for Germany, Austria and Switzerland. Registries change their pages and prices. If a source stops showing what this file says, note it and move to the next one. Sources marked (check) were not opened while writing this file. Open each once before relying on it.
 
-## Who to email
+## Who to write to
 
-In a local business with under about 30 people, the owner decides on marketing. Above that, a general manager or office manager often does, and the owner still signs. Default: the owner. Second choice: the person who signs the review replies, because that person is already watching how customers see the business.
+In a local business with under about 30 people, the owner (Inhaber, Geschäftsführer) decides on marketing. Above that, an office manager often does, and the owner still signs. Default: the owner. Second choice: the person who signs the review replies.
 
 ## Sources, in the order that usually works
 
 | Source | What it gives | Cost | How to read it |
 |---|---|---|---|
-| The site's About, Team or Our Story page | Owner's name, often a photo and the founding story | Free | "Founded by", "owner", "president". A family name in the business name is a hint, not proof. |
-| Owner replies on Google reviews | A first name signed under replies | Free | "Thanks, Dana" on forty replies is a strong signal. A reply signed "The Team" tells you nothing. |
-| State license lookup | The license holder for the trade | Free | For a one-license shop, that's usually the owner. Bigger shops list a qualifier who may be an employee. |
-| State business registry | Officers, managers, registered agent | Usually free to search; some states charge per search or per document | The registered agent is sometimes the owner and sometimes a filing service. Officers and managers are the better read. |
-| BBB profile | "Business Management" and "Contact Information" names | Free | Often the owner, sometimes stale. Check the date on the profile. |
-| LinkedIn | Title and tenure | Free, by hand | A person searches it. The agent never fetches it (login-walled) and nothing scrapes it. |
-| Local news, Chamber pages, award write-ups | Owner quoted by name | Free | Good second source to confirm a name. |
-
-**Texas example.** The Comptroller's Taxable Entity Search is free and shows the registered agent plus the officers or managers from the company's Public Information Report. The plumbing board's free license lists name a Responsible Master Plumber for each plumbing company. Two free sources that agree make a name confirmed.
+| **Impressum** on the business's own site | Legal name, postal address, the named representative (Inhaber / Geschäftsführer), register number | Free | Websites in Germany must carry it (§5 DDG). Austria and Switzerland have similar duties (check). It is the best first source: name and postal address in one place. |
+| About, Team or "Über uns" page | Owner's name, photo, founding story | Free | "Gegründet von", "Inhaber", "Meisterbetrieb". A family name in the business name is a hint, not proof. |
+| Owner replies to Google reviews | A first name signed under replies | Free | "Danke, Dana" on forty replies is a strong signal. "Ihr Team" tells you nothing. |
+| **DE:** Handelsregister (handelsregister.de) and Unternehmensregister | Managing directors of a GmbH, owner of an eingetragener Kaufmann | Basic search free; some documents cost a fee (check) | A sole trader (Einzelunternehmer) often has no entry. The Impressum is then the source. |
+| **DE:** Handwerkskammer directory (check) | Registered craft businesses in the Handwerksrolle, by trade and region | Free (check) | Names the business. The owner's name often only appears in the Impressum. |
+| **AT:** WKO Firmen A–Z (check), Firmenbuch | Business and contact data, managing directors | WKO free; Firmenbuch extracts cost a fee (check) | Same pattern as DE. |
+| **CH:** Zefix, UID-Register | Legal form, address, board members | Free | search.ch and local.ch give the phone and the directory entry (asterisk flag for phone calls). |
+| North Data and similar aggregators (check) | Linked register data: managing directors, address | Partly free | Treat as a pointer. Confirm in the register or the Impressum. |
+| LinkedIn / XING | Title and tenure | Free, by a person | A person searches by hand. The agent never fetches it (login wall) and nothing scrapes it. |
+| Local news, Innung and Chamber pages, award write-ups | Owner quoted by name | Free | A good second source to confirm a name. |
 
 ## Confidence
 
-- **Confirmed:** two independent sources agree (the registry and the review replies, the site and the license).
-- **Likely:** one good source (the site says "owner", or the registry lists one manager).
-- **Guess:** inferred (a family name in the business name). Write "Hi there", not a name.
+- **Confirmed:** two independent sources agree (Impressum and register, site and review replies).
+- **Likely:** one good source (the Impressum names an Inhaber).
+- **Guess:** inferred (a family name in the business name). Address the letter "An die Geschäftsleitung", not to a name.
 
 ## The address
 
-Free path, in order:
+**Postal address:** from the Impressum or the register. The letter goes to the business address in the Impressum. Do not use a private address that appears in some other source.
 
-1. Published on the site: the contact page, the footer, the privacy policy, a PDF form, the careers page.
-2. Published elsewhere: directory listings, the registry filing, a press release, a trade association listing.
-3. `dig MX {domain}` tells you whether the domain receives email at all and who hosts it. It does not tell you whether a person's mailbox exists. Run it only for a real domain the user gave, never a placeholder, and report it in one line at most.
-
-Paid options, when the free path runs out: Hunter, Apollo, Snov.io and Clay all find and verify work emails, priced by credits or a monthly plan, most with a small free allowance. They differ in coverage for very small businesses, so test one on ten known owners before buying a plan.
-
-Never send to a guessed pattern (first@domain) without verification. A bounce costs the sending domain's reputation for every email after it.
+**Email address:** collect it only to record where you may reach the person after they agreed. Do not use an address from the Impressum to send a first message. An Impressum address is not consent to marketing mail. See `dach-outreach-rules.md`.
 
 ## What not to do
 
 - Don't call the business pretending to be a customer to get the owner's name.
-- Don't scrape LinkedIn or use tools that log into it as you.
-- Don't buy a list and blast it. One owner, one email, one thing.
+- Don't scrape LinkedIn, Xing or Google Maps, and don't use tools that log in as you.
+- Don't buy an address list.
+- Don't save names to the assistant's own memory. Prospect data stays in the campaign folder, with the source written next to each name and a deletion date.

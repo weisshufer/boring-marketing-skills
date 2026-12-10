@@ -2,7 +2,7 @@
 
 Load at Phase 6, or whenever a prospect asks "what else do you do?". Fourteen fixes an agency can sell one at a time. Each names the broken thing the way an owner would, the fix, how you'll both know it worked, and how long that takes to show.
 
-**Prices are yours.** Example only, replace before anything goes out: a single fix like these might be offered at a fixed price in a range such as $500 to $1,500, depending on scope. That range is an illustration, not a market rate or a recommendation.
+**Prices are yours.** Example only, replace before anything goes out: a single fix like these might be offered at a fixed price in a range such as €500 to €1,500, depending on scope. That range is an illustration, not a market rate or a recommendation.
 
 The rule for every row: agree the baseline before you touch anything. A fix with no "before" number can't show it worked.
 

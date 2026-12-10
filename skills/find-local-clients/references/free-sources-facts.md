@@ -8,21 +8,21 @@ Load at Phase 2, and again before using the Places API.
 
 | Source | What it gives | Cost | Notes |
 |---|---|---|---|
-| State license board | Every licensed business or license holder in the trade; the holder's name, often the owner | Free | Coverage varies by state and trade. Some states don't license roofers or handymen at all. Search "[state] [trade] license lookup". |
+| Chamber and craft directories (DACH) | Registered businesses by trade and region: Handwerkskammer (DE, check), WKO Firmen A–Z (AT, check), Zefix (CH) | Free (check) | The closest DACH equivalent of a US license list for Handwerk. Coverage varies. Other trades: IHK member data is not public in bulk (check). |
+| Gelbe Seiten, Das Örtliche, local.ch, search.ch, herold.at (check) | Names, phones, sites, categories | Free to read | Reading single pages is fine. Bulk copying may break the directory's terms, so use it for the shortlist, not as a data dump. |
 | Search results (WebSearch) | Names, sites, phones for the businesses customers actually find | Free | Use 4 to 6 phrasings. Results lean toward businesses with sites; the license list catches the rest. |
-| BBB profile | Years in business, owner or management names, complaint count and type | Free | Accreditation is paid, so "not accredited" means nothing. Complaints about the work feed the park rule. |
-| Trade association and Chamber directories | Established, owner-run members | Free | Members are self-selected toward businesses that pay for things. |
+| Review sites (Google, Trustpilot, ProvenExpert, Kununu for employer signals) | Rating, count, complaint types | Free | Complaints about the work feed the park rule. Treat Trustpilot as one signal; it is easy to game. BBB, Yelp and Angi are not useful in DACH. |
+| Innung, trade association and Chamber directories | Established, owner-run members | Free | Members are self-selected toward businesses that pay for things. |
 | Google profile, looked at by a person | Rating, count, newest reviews, owner replies, photos (fleet, crew), the "Google Guaranteed" badge | Free | By hand, shortlist only. No bots. |
 | Google Ads Transparency Center | Google ads a business ran, by date and region, with the text and format | Free | Search the domain, not the name: a domain search groups every advertiser account pointing at the site. No export and no API, so it is a hand check. |
 | Meta Ad Library | Active Facebook and Instagram ads by page | Free | Search the page name; filter to active ads in the country. |
 | Google Places API (New) | Rating, review count, website, phone, open or closed, a stable place ID, for a whole cell in one run | Free inside monthly caps; a Google Cloud project with billing turned on is still required | Optional. `scripts/places_search.py`. Facts below. |
 
-## Texas example (one state, verified 2026-11-13)
+## Owner data (DACH)
 
-- The Texas State Board of Plumbing Examiners publishes free CSV downloads of license holders, including a Responsible Master Plumber list carrying the last known company name for each. A plumbing company offering work to the public must have at least one Responsible Master Plumber, so this list is close to a census of plumbing companies, with a name attached to each.
-- The Texas Comptroller's Taxable Entity Search is free and shows a company's registered agent and the officers or managers from its Public Information Report. That is usually the owner. (Used by `/pitch-the-fix` for owner lookup.)
+The owner's name usually comes from the Impressum (legal duty in Germany, §5 DDG) and the commercial register (Handelsregister DE, Firmenbuch AT, Zefix CH). Details and cost are in `pitch-the-fix/references/owner-lookup.md`. Collect names only for the shortlist, and write the source next to each name.
 
-Other states have their own versions. The Secretary of State business search and the trade's license lookup are the two to look for.
+**Data protection.** A named owner is personal data (GDPR / DSGVO, DSG in Switzerland). Keep prospect data small, write the reason for contacting each business, and delete it 6 months after the last contact unless the person agreed to stay in touch. See `pitch-the-fix/references/dach-outreach-rules.md`.
 
 ## Google Places API (New): the facts that matter here
 
@@ -36,4 +36,4 @@ Other states have their own versions. The Secretary of State business search and
 ## Things that look free and aren't worth it
 
 - **Scraping Maps** with a cloud scraper or a browser bot. It breaks Google's terms, it breaks often, and the free paths above get the fields a ranking needs.
-- **Buying a list** of "plumbers in Dallas" from a data vendor. The names are there; the fields that rank (first screen, ad promise, reply rate) are not, so you do Phases 3 and 4 anyway.
+- **Buying a list** of "Sanitärbetriebe in München" from a data vendor. The names are there; the fields that rank (first screen, ad promise, reply rate) are not, so you do Phases 3 and 4 anyway.

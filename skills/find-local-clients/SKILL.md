@@ -1,8 +1,8 @@
 ---
 name: find-local-clients
-description: For agencies and freelancers. Picks one trade and one town, gathers the businesses from free sources (search results, license lists, directories, the map pack checked by hand), and ranks who is losing the most customers, with a can-pay tier and the single biggest problem per business backed by evidence anyone can re-check. Use when you need local clients to pitch, want a prospect list for a trade and a town, or ask which businesses in a town need marketing help.
+description: For agencies and freelancers. Picks one trade and one town, gathers the businesses from free sources (search results, Chamber and craft directories, directories, the map pack checked by hand), and ranks who is losing the most customers, with a can-pay tier and the single biggest problem per business backed by evidence anyone can re-check. Use when you need local clients to pitch, want a prospect list for a trade and a town, or ask which businesses in a town need marketing help.
 when_to_use: find me clients, find local clients, prospect list, who should I pitch, find plumbers to pitch, businesses losing customers, which roofers need marketing help, build a lead list for my agency, rank local businesses, which businesses in my town need help, find clients for my agency
-argument-hint: "[trade] [town], e.g. plumbers Dallas TX"
+argument-hint: "[trade] [town], e.g. Sanitär München"
 metadata:
   boring:
     version: 4.1.1
@@ -15,7 +15,11 @@ metadata:
         gains: "reads business sites built in JavaScript that a plain fetch returns empty"
 ---
 
-# Find Local Clients
+# Find Local Clients (DACH edition)
+
+**This fork targets Germany, Austria and Switzerland.** Sources are Chamber and craft directories, Gelbe Seiten / Das Örtliche / local.ch, search results, and the Google profile looked at by a person. US sources (state license lists, BBB, Yelp, Angi) do not apply. The list ends with a **first-contact plan per business** that follows `../pitch-the-fix/references/dach-outreach-rules.md`: letter, visit, or a call where the law allows. No cold email.
+
+**Language.** Write the list in the language of the user's input. Business facts stay in the language of the source. Replace "$" with "€" (CHF in Switzerland).
 
 This skill takes one trade in one town and ranks every business in it by how many customers it is losing, with a can-pay tier and the one problem worth pitching. Done means a list an agency could start emailing tomorrow, where every row names its biggest problem in the owner's words and carries evidence someone else can re-check in two minutes.
 
@@ -37,7 +41,7 @@ A cell is one trade in one town. Default size: 40 to 120 businesses. Smaller and
 
 If the user hasn't picked a trade, apply three checks and recommend one:
 
-1. **Ticket size.** A job worth $500 or more, or work that recurs (maintenance plans, cleanings). One extra job a month has to pay your fee in the owner's head.
+1. **Ticket size.** A job worth €500 or more, or work that recurs (maintenance plans, cleanings). One extra job a month has to pay your fee in the owner's head.
 2. **Urgency.** Emergencies and seasons force a fast call, so a leak at the phone costs real money. Plumbing, HVAC, roofing after storms, garage doors, restoration, towing, locksmiths.
 3. **Owner-run.** Crews of about 3 to 30 with one decision maker. Franchise locations often can't touch their own site or ads; list them, but mark them `franchise` and keep them out of the top ten unless the user sells to franchisees.
 
@@ -47,15 +51,17 @@ Write the cell to `./campaigns/prospects-{trade}-{town}/cell.md`: trade, town an
 
 Free sources, in the order that gives the cleanest list. Load `references/free-sources-facts.md` for the details and the dated facts behind each one.
 
-1. **The state license list**, where the trade is licensed. It is the most complete list there is and it names the license holder, who is often the owner. Some boards publish the whole list as a free download; Texas plumbing is one.
+1. **Chamber and craft directories**: Handwerkskammer (DE), WKO Firmen A–Z (AT), Zefix and cantonal lists (CH). They are the closest thing to a license list for Handwerk. Check each one once for what it shows (see `references/free-sources-facts.md`).
 2. **Search results.** WebSearch 4 to 6 phrasings a customer would type: "[trade] [town]", "emergency [trade] [town]", "[trade] near [neighborhood]", "best [trade] in [town]", plus the money service ("water heater replacement [town]"). Record names, sites and phones.
-3. **Directories.** BBB (years in business, management names, complaint count), the trade association's member directory, the Chamber of Commerce, Angi and Nextdoor where they load. Yelp often blocks fetches; skip it when it does and say so.
+3. **Directories.** Gelbe Seiten, Das Örtliche, local.ch, search.ch, herold.at, the Innung or trade association's member directory, the local Chamber. Read single pages for the shortlist; do not copy a directory in bulk. If a site blocks the fetch, skip it and say so.
 4. **Optional: the Google Places API** with the user's own key. It is the terms-friendly way to pull rating, review count, website, phone and open-or-closed for the whole cell in one run: `python3 ${CLAUDE_SKILL_DIR}/scripts/places_search.py "plumber in Dallas, TX" "emergency plumber Dallas, TX" > places.csv`. The free monthly allowance covers several cells. It returns at most five reviews per place and no owner replies, so Phase 4 is still by hand.
 5. **Optional: treg** (`TREG_TOKEN`). We use treg when we want SERP, lead or ad data from several providers without opening an account at each: one token, pay per call. Without it, steps 1 to 3 and the hand checks in Phase 4 build the same list. The hard rule below applies to anything pulled this way.
 
+**Hard rule (data protection):** an owner's name is personal data under the GDPR (DSGVO; DSG in Switzerland). Collect names only for the shortlist, from public business sources, and write the source beside each name.
+
 **Hard rule:** no Google Maps scrapers (Apify, Outscraper, home-made bots), no logged-in tricks, no bulk automated browsing of Maps. Google's terms forbid scraping Maps content. A person looking at a profile and writing notes is fine; a bot pulling 500 profiles is not. If you use the Places API, keep the place IDs (the terms allow that) and treat the other fields as a snapshot for this run.
 
-Merge duplicates by phone number or domain. Drop permanently closed listings. Save `businesses.csv` with: name, site, phone, sources, license holder, place ID, franchise flag, notes.
+Merge duplicates by phone number or domain. Drop permanently closed listings. Save `businesses.csv` with: name, site, phone, sources, owner or Inhaber (from the Impressum, with the source), place ID, franchise flag, notes. Write a deletion date (6 months after the last contact) in `cell.md`.
 
 ## Phase 3: First pass on everyone (cheap fields)
 
@@ -110,13 +116,13 @@ Run these checks silently before writing the list. Fix what fails and show only 
 
 - **Re-check three rows** at random against their evidence. If one fails, re-check the whole shortlist for the same mistake.
 - **Every problem is re-checkable** by a stranger: a URL, a date, and what to look at. "Site feels dated" is not evidence.
-- **No invented money.** You can't see their call volume or revenue. A row never says "losing $X a month". The pitch does the math with the owner's own numbers.
+- **No invented money.** You can't see their call volume or revenue. A row never says "losing €X a month". The pitch does the math with the owner's own numbers.
 - **Inferences are labeled.** "Probably owner-operated (one name on every review reply)" is fine with the word "probably".
 - **The note** closes the list, once, in plain words (see Output). A list built only from the user's own file says so.
 
 ## What this list can't tell you
 
-How many calls they get, how many they close, whether the owner answers email, or whether they just signed with another agency. The list ranks visible leaks. The first reply tells you the rest.
+How many calls they get, how many they close, whether the owner answers the phone, or whether they just signed with another agency. The list ranks visible leaks. The first reply tells you the rest.
 
 ## Output
 
@@ -153,7 +159,7 @@ How: `${CLAUDE_SKILL_DIR}/../start-here/references/taste-loop.md`.
 
 ## What's next
 
-- `/pitch-the-fix`: take the top five tier A rows and write one email each about their one problem (~10 min each)
+- `/pitch-the-fix`: take the top five tier A rows and write one first-contact letter each (or a call script where allowed) about their one problem (~10 min each)
 - `/first-screen-check`: the full phone check on the top ten before you pitch, so the screenshot is ready (~5 min each)
 - `/reviews` or `/speed-to-lead`: when one leak dominates the town, build the fix once and sell it to every business that has it (~30 min)
 - `/ai-search`: when the found stage matters to your offer, a proper AI-answer read per business (~20 min)

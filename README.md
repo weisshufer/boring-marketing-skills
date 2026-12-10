@@ -1,3 +1,5 @@
+> **DACH fork** of [boringmarketer/boring-marketing-skills](https://github.com/boringmarketer/boring-marketing-skills) (MIT). Branch `dach`. Changes so far: `find-local-clients`, `pitch-the-fix` and `start-here` are adapted for Germany, Austria and Switzerland (sources, owner lookup, UWG/DSGVO outreach rules, letter instead of cold email, output in the input language). The other skills are unchanged and still carry US examples. The outreach rules are not legal advice and have not been reviewed by a lawyer. Original text below.
+
 # Boring Marketing Skills
 
 Free marketing skills for your AI agent: research, positioning, copy, pages, SEO, AI search, ads, email and content, plus a deep pack for local businesses and the people who market them.

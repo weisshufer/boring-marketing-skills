@@ -28,3 +28,4 @@ skills/reviews/references/review-policy-facts.md
 skills/speed-to-lead/references/speed-evidence.md
 skills/site-audit/references/crawler-facts.md
 skills/creative/references/ad-formats.md
+skills/pitch-the-fix/references/dach-outreach-rules.md

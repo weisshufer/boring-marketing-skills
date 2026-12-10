@@ -46,23 +46,20 @@ What separates them is not writing skill. It is one real observation, their own 
 Good: their thing in two to five words, lower case is fine. `your 24/7 ad` · `the call button on your site` · `last month's reviews`.
 Bad: "Quick question", "Partnership opportunity", their name and an emoji, "Re:" on a first email, anything in all capitals.
 
-## Sending rules (CAN-SPAM basics, from the FTC's compliance guide)
+## Sending rules (DACH)
 
-These are hard rules for US recipients. The law makes no exception for business-to-business email.
+The US CAN-SPAM rules do not apply to recipients in Germany, Austria or Switzerland. The DACH rules are stricter, and they change the first step. Load `dach-outreach-rules.md` first.
 
-1. The From, To, Reply-To and routing information are accurate and identify you.
-2. The subject line reflects what's in the email.
-3. It's clear the email is a pitch. Plain wording does this ("I build sites for plumbers... I can fix it this week").
-4. It carries your valid physical mailing address. A registered PO box or private mailbox counts.
-5. It tells the reader how to opt out, and the way out keeps working for at least 30 days after you send.
-6. Opt-outs are honored within 10 business days, with no fee and no hoops.
-7. If someone sends for you, you are still responsible.
+1. **No cold email, and no pitching LinkedIn or XING message, to a company in Germany or Austria.** A prospect must agree in advance. One unwanted email can already lead to a cease-and-desist letter (Abmahnung) with costs.
+2. **The first contact is a letter, a visit, or (Germany, Switzerland) a call with a written reason.** The rubric below scores the *content* of that first contact in the same five dimensions. A letter and a call script are scored like an email.
+3. **An email is allowed after the owner agrees.** Record the date, the channel and the words of the agreement in the pitch file. Then this rubric applies to the email as written.
+4. The sender is named with a real postal address, and the text makes clear it is a pitch.
+5. Opt-out and objection are honored the same day. The business goes on the do-not-contact list.
+6. If someone sends for you, you are still responsible.
 
-Each email that breaks the law can cost up to $53,088 (FTC, as of Nov 2026). Outside the US: Canada's CASL, and the UK and EU rules, are stricter about consent. Check before sending there.
+Rows 1 to 3 are hard rules. Rows 4 to 6 are the floor for every channel.
 
 ## Delivery, kept small
 
-- Send from a real inbox with a real signature, a few a day at first. Volume is what gets a domain flagged.
-- Many agencies send cold email from a second domain so their main domain's mail keeps landing. Set it up with SPF, DKIM and DMARC before the first send. Give this as one line of advice; never audit a domain the user hasn't named.
-- Over about 5,000 a day to Gmail, Yahoo or Outlook addresses, the bulk-sender rules apply (one-click unsubscribe, complaint rate under 0.1%). A local agency pitching one town shouldn't be anywhere near that.
-- No tracking pixels or link tracking in the first email.
+- Letters: a real envelope with a printed address, a signature by hand. A window envelope with a company-style label reads as mass mail.
+- Email after consent: send from a real inbox with a real signature, SPF, DKIM and DMARC set up before the first send. No tracking pixels or link tracking in the first email.

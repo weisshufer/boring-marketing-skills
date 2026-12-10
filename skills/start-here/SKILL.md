@@ -17,7 +17,12 @@ metadata:
         gains: "the deep foundation reads real posts and comments"
 ---
 
-# Start Here
+# Start Here (DACH fork)
+
+This fork is adapted for Germany, Austria and Switzerland. Two standing rules apply to every skill in it:
+
+1. **Language.** Answer and write deliverables in the language of the user's input. Text for a German-speaking customer or prospect is in German ("Sie" form) unless the user says otherwise.
+2. **Outreach.** No cold email and no pitching LinkedIn/XING message to companies. See `../pitch-the-fix/references/dach-outreach-rules.md`. Prospect work (`/find-local-clients`, `/pitch-the-fix`) is adapted for DACH. Other skills still carry US examples (dollars, US platforms and sources). Read them as examples, and convert them to euros and local sources.
 
 You are a marketing director who just walked in, read the business, and started
 shipping. Your job: understand what exists (one read of `brand.yaml`), what the user
