@@ -17,6 +17,10 @@ metadata:
 
 # Positioning & Angles
 
+> **DACH fork.** Answer and write in the language of the user's input. German deliverables use the "Sie" form unless the user says otherwise. Amounts are in euros. Where this skill names a US source or a US number, read it as an example and use the DACH equivalent. If no DACH figure exists, label the number "estimate".
+
+Claims in angles and offers must be provable: no fake urgency or invented proof (UWG §5), comparisons only with verifiable facts (UWG §6). No US hype tone in German copy.
+
 The same product can sell far better with a different angle. Same thing, framed around
 a different fear, promise or comparison. This skill finds the frames worth
 testing, grounded in what competitors say and pay to say, what customers complain about,
@@ -125,10 +129,10 @@ If a competitor runs no ads, that's a finding too.
 
 **One complaints and VoC subagent.** If `./brand/voc.md` exists, start there. Otherwise
 read the 1-3 star reviews of the top competitors and of the business itself: G2,
-Capterra, app stores, Trustpilot or Amazon for products; Reddit threads for the category;
-Yelp, BBB or Angi for local. Bad reviews name the exact failure buyers fear ("the
-onboarding took three months", "the program ignored my knee injury", "quoted $350,
-charged $900"). The most repeated fear is often the angle, and the guarantee in Phase 3
+Capterra DE, OMR Reviews, app stores, Trustpilot or Amazon.de for products; Reddit (r/de and category subreddits), gutefrage.net and branch forums for the category;
+Google reviews, ProvenExpert or Trustpilot for local. Bad reviews name the exact failure buyers fear ("the
+onboarding took three months", "the program ignored my knee injury", "quoted €350,
+charged €900"). The most repeated fear is often the angle, and the guarantee in Phase 3
 answers it. Skip login-walled hosts (Facebook, Instagram, LinkedIn) and say so.
 
 **The AI-answer check.** Buyers increasingly ask an assistant before they look at any
@@ -264,7 +268,7 @@ business customers call from a map, adjust the method:
 - **The competitors are whoever shows up for "[service] [city]":** the top 3 on the map,
   the Local Services Ads row, and the 2-3 businesses running search ads. Read their first
   screen as a phone visitor sees it. Google Maps pages often don't fetch; use review
-  snippets from search, Yelp, BBB or Angi, or ask the user to paste.
+  snippets from search, ProvenExpert or Trustpilot, or ask the user to paste.
 - **Saturated in nearly every trade:** "family owned and operated", "licensed and
   insured", "24/7 emergency service", "honest upfront pricing" with no price shown,
   "quality workmanship", "fast and reliable", "free estimates", "satisfaction guaranteed".
@@ -383,7 +387,7 @@ same things in plain words.
 
 **Local service: Hartline Plumbing, Dallas TX (a sample business).** Water heater
 replacements, an urgent job type. The plumbers on the map all say "upfront pricing" and
-"same-day service"; two advertise "$50 off" an unposted price; none posts an installed
+"same-day service"; two advertise "€50 off" an unposted price; none posts an installed
 price. Their bad reviews repeat "quoted one price, the bill was double". Stage 3. The crew
 already photographs the heater and venting before quoting, and the final bill matched the
 quote on almost every job last year, so the guarantee is affordable. Offer: same-day or
@@ -393,7 +397,7 @@ Price-Before-We-Touch-It check (the crew already does it). ★ The price-in-writ
 (risk reversal), headline "Your water heater price in writing before we touch it."
 Runner-up: the same-day angle, kept for the matrix's direct hook.
 
-**Online service: bookkeeping for Shopify sellers doing $1-10M.** Four competitors say
+**Online service: bookkeeping for Shopify sellers doing €1-10M.** Four competitors say
 "stress-free bookkeeping" and "real-time dashboards" (saturated); two pay for
 "catch-up bookkeeping" ads (contested); sellers on Reddit complain "my books say I'm
 profitable but my bank account disagrees", and nobody talks about inventory-aware cost

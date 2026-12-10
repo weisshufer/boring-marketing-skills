@@ -62,7 +62,7 @@ step or the result ("the Two-Nudge Rule", "the 21-Point Spring AC Check"). Weak 
 ## Explaining it
 
 Two sentences with a "because": "We send you the camera video before we quote, because a
-slow drain can be a $200 clog or a $6,000 broken line, and you should see which one before
+slow drain can be a €200 clog or a €6,000 broken line, and you should see which one before
 anyone charges you."
 
 ## Tests

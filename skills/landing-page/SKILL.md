@@ -17,6 +17,15 @@ metadata:
 
 # Landing Page
 
+> **DACH fork.** Answer and write in the language of the user's input. German deliverables use the "Sie" form unless the user says otherwise. Amounts are in euros. Where this skill names a US source or a US number, read it as an example and use the DACH equivalent. If no DACH figure exists, label the number "estimate".
+
+**Rules for German-language pages** (the norm is named so the user can look it up; this is not legal advice):
+- No fake scarcity or urgency (countdown timers that reset, "nur noch 2 Plätze" when it is not true) and no invented testimonials or review counts: misleading claims, UWG §5.
+- Comparisons only with facts the page can verify and show: UWG §6.
+- Link Impressum and Datenschutzerklärung from every landing page (footer at minimum): Impressum duty under TMG/DDG, privacy information under DSGVO.
+- Tracking pixels and analytics load only after cookie consent. Say so in the build notes, and keep the page working when consent is declined.
+- Copy in "Sie" form, plain and concrete. No US hype tone ("Revolutionieren Sie…", "Game-Changer", "Jetzt durchstarten!").
+
 A landing page is an argument with a URL. `/direct-response-copy` owns the words;
 this skill owns everything that happens to them on the way to a visitor: section
 architecture, the build, the ship. "Done" is a page that renders the approved copy
@@ -207,7 +216,7 @@ section stack, the thank-you page and a worked example.
 | A big, considered job (water heater or HVAC replacement, roof, remodel, implants) | **Quote page** (free estimate or inspection visit) | Request the estimate | Call |
 
 The logic underneath, from direct-response funnel practice: the size of the decision sets
-the mechanism (a few hundred dollars books on a page; thousands need a conversation, so
+the mechanism (a few hundred euros books on a page; thousands need a conversation, so
 the page's job is to get the estimate visit, not to sell the job), the traffic sets the
 front end, and awareness sets the first page's job.
 

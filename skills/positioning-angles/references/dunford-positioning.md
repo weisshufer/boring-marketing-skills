@@ -25,7 +25,7 @@ reach time, money or worry:
 
 **4. Best-fit customers.** Who cares most about that value. Find them in the history:
 which customers had the best margin, the least support load, the best results and
-reviews? That's the segment, described narrowly ("Shopify sellers doing $1-10M with
+reviews? That's the segment, described narrowly ("Shopify sellers doing €1-10M with
 physical inventory", "owners of pre-1970 houses in East Dallas").
 
 **5. Market category.** The frame that makes the value obvious. The same company can be "a
@@ -39,7 +39,7 @@ local business, the Google Business Profile primary category.
 For [best-fit customers] who [situation], [product] is the [category] that [key value].
 Unlike [primary alternative], we [the attribute that proves it].
 
-- "For Shopify sellers doing $1-10M who carry inventory, [the firm] is the e-commerce
+- "For Shopify sellers doing €1-10M who carry inventory, [the firm] is the e-commerce
   bookkeeping service that reconciles cost of goods to stock every month. Unlike
   generalist bookkeepers, we close books that match your bank account." (an illustrative firm)
 - "For East Dallas homeowners with older cast-iron drains, Hartline Plumbing (a sample

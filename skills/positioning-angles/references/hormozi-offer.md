@@ -86,7 +86,7 @@ for it, or the cost of the nearest alternative).
 
 A mediocre offer to a starving crowd beats a great offer to an indifferent market. Check
 three things: real pain, the ability to pay, and a way to reach them. Narrow the market
-until all three are obvious: "bookkeeping for Shopify sellers doing $1-10M" over "small
+until all three are obvious: "bookkeeping for Shopify sellers doing €1-10M" over "small
 business bookkeeping"; for a local business, the job type plus the area the crew can
 reach.
 
@@ -108,7 +108,7 @@ angle. Offer shapes that work:
   honestly; never invent an APR.
 - **A same-day rule with a condition.** "Call by noon, fixed today" is more believable
   than "same-day service". Keep it only if dispatch can.
-- **Add-ons over discounts.** "$50 off" an unposted price is the most saturated local ad.
+- **Add-ons over discounts.** "€50 off" an unposted price is the most saturated local ad.
   Haul-away, a camera video or a year of priority scheduling says more.
 
 Guarantees that fit trades, each answering the fear it names:

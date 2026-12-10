@@ -14,6 +14,8 @@ metadata:
 
 # Performance Review
 
+> **DACH fork.** Answer and write in the language of the user's input. German deliverables use the "Sie" form unless the user says otherwise. Amounts are in euros. Where this skill names a US source or a US number, read it as an example and use the DACH equivalent. If no DACH figure exists, label the number "estimate".
+
 Generators make bets: a ★ Quick Pick, a priority-1 cluster, a recommended A/B. This skill checks the bets against real numbers, writes what held up into `./brand/learnings.md` as priors every generator reads and applies, and names the one bottleneck worth fixing next. Done means a diagnosis a skeptic would sign, priors a generator can apply without interpretation, and 3-5 next actions ranked by expected impact, never a wall of charts. The pipeline below is a floor, not a ceiling. Better judgment for the data in hand wins, stated in one line. The two hard rules below are not defaults.
 
 Two hard rules govern everything below:
@@ -54,7 +56,7 @@ Identify the source by its columns, not by what the user calls it:
 | source/medium/campaign, sessions, key events / conversions | GA4 |
 | ad name / ad set, amount spent, results, CPM, CTR | Meta Ads |
 | date/time, direction, status or result, duration, from/to number | Phone system call log (Quo or OpenPhone, CallRail, RingCentral and others) |
-| date, order or customer id, amount, new or returning | Store or payment system orders (the online denominator) |
+| date, order or customer id, amount, new or returning | Store or payment system orders (the online denominator). For service businesses in DACH the revenue source is often a Lexware or DATEV export (Umsatz or Erlöse per month): ask for it, since the ad platforms do not show real revenue |
 | campaign name, impressions, clicks, spend, leads | LinkedIn Ads |
 | subject/post title, recipients/delivered, opens, clicks, unsubscribes | Beehiiv or Kit campaign report |
 

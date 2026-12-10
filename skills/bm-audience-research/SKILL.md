@@ -17,6 +17,14 @@ metadata:
 
 # Audience Research
 
+> **DACH fork.** Answer and write in the language of the user's input. German deliverables use the "Sie" form unless the user says otherwise. Amounts are in euros. Where this skill names a US source or a US number, read it as an example and use the DACH equivalent. If no DACH figure exists, label the number "estimate".
+
+**DACH sources.** Read the US sources in the table below as examples. For DACH use: Google reviews, Trustpilot, ProvenExpert, OMR Reviews and Capterra DE (reviews); gutefrage.net, Reddit (r/de, r/Finanzen-type subreddits for the topic) and branch forums (forums of the trade or profession). Read Angi, Yelp, BBB and Nextdoor as Google reviews, ProvenExpert and local forums. Amazon means Amazon.de.
+
+**Quotes keep the original language.** A German quote stays German in `voc.md`; do not translate it. Add a translation only in a separate line if the user needs one.
+
+**DSGVO.** Quote public posts only. Store the quote and its URL and nothing else about the person: no name, no profile link beyond the quote URL, no profile data. Skip private groups and anything behind a login.
+
 Find the rooms where your buyers complain, compare, and confess, and bring back their
 exact words. Done means two files: an audience profile where every claim traces to
 evidence, and a verbatim language bank that lets every downstream skill enter the
@@ -137,7 +145,7 @@ Fan out **one subagent per source**, all in parallel, using the Task/Agent tool
   segment_signal: <role/identity cues in the text, or "none">
 ```
 
-Hard rules for miners: **verbatim or nothing**: paraphrase is not evidence; no quote
+Hard rules for miners: **public posts only, no personal data beyond the quote and its URL (DSGVO)**; **verbatim or nothing**: paraphrase is not evidence; no quote
 without a URL; skip inaccessible sources (login walls, blocked scrapes) and report the
 skip rather than improvising; flag suspected astroturf entries instead of silently
 including them.

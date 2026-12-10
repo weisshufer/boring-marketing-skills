@@ -28,8 +28,8 @@ Each stack is the default. Cut with the deletion test; add only with a reason.
 
 Zip or address first (it qualifies the area and commits the visitor), then the service,
 then a time slot, then contact details. The first screen holds the promise headline, the
-proof line and the zip field. Price shown up front when it's fixed ("Drain cleaning,
-$149"). The phone number stays visible for people who'd rather call.
+proof line and the PLZ field. Price shown up front when it's fixed ("Drain cleaning,
+€149"). The phone number stays visible for people who'd rather call.
 
 **Quote page** (big jobs)
 
@@ -86,7 +86,7 @@ Its Google Ads run three ad groups:
 | Ad group | Ad promise (exact words) | Page type | Headline |
 |---|---|---|---|
 | Emergency | "24/7 Emergency Plumber. Same-Day Service in Dallas." | Call-first | "24/7 Emergency Plumber in Dallas. Same-Day Service." |
-| Drain cleaning | "Drain Cleaning $149. Book Online Today." | Booking | "Drain Cleaning in Dallas, $149. Book Online Today." |
+| Drain cleaning | "Drain Cleaning €149. Book Online Today." | Booking | "Drain Cleaning in Dallas, €149. Book Online Today." |
 | Water heater replacement | "Free Water Heater Estimate. Installed Next Day." | Quote | "Free Water Heater Estimate. Installed Next Day in Dallas." |
 
 Before, all three sent clicks to the homepage, whose first screen said "Quality Plumbing
