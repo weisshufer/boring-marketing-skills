@@ -28,7 +28,7 @@ Existing customers have a narrow exception (§7 Abs. 3 UWG). It does not apply t
 - **Second default: a visit or a phone call in Germany/Switzerland**, with the reason written in the pitch file. The skill writes a call script (5 sentences) and the documented reason. It does not write a cold email.
 - **Email is the second step**, after the owner says yes in a call, in person, or by replying to a letter. Record when, where and in what words the owner agreed. Keep that record.
 - **No follow-up chain by message.** The old day-3 and day-9 emails become: one follow-up letter or one call after about two weeks, only with a new finding. After a "no", stop and put the business on the do-not-contact list the same day.
-- **Never auto-send, never auto-dial.** The skill writes drafts and scripts. Alex sends and calls.
+- **Never auto-send, never auto-dial.** The skill writes drafts and scripts. The user sends and calls.
 
 ## Data protection (GDPR / DSGVO, DSG in Switzerland)
 
