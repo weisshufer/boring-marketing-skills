@@ -30,7 +30,7 @@ If `./brand/learnings.md` has entries about content (formats, angles, lengths th
 
 ## Modes
 
-- **Create** (default): keyword → published-ready article. If a content brief exists at `./campaigns/content-plan/{keyword-slug}.md` (from /keyword-research), load it. Don't re-research what it already settled. If a play exists for the topic (`./campaigns/content-plan/play-*.md`), find this piece in it: the hub links out to every spoke, each spoke links up to the hub and across to its nearest sibling, and the play's acceptance check for this piece goes in the output.
+- **Create** (default): keyword → published-ready article. If a content brief exists at `./campaigns/content-plan/{keyword-slug}.md` (from /bm-keyword-research), load it. Don't re-research what it already settled. If a play exists for the topic (`./campaigns/content-plan/play-*.md`), find this piece in it: the hub links out to every spoke, each spoke links up to the hub and across to its nearest sibling, and the play's acceptance check for this piece goes in the output.
 - **Refresh**: an article already exists at `./campaigns/content/{keyword-slug}.md`, or the user points at one. Skip to **Refresh Mode** below. Always check for an existing file before creating. Never silently overwrite.
 
 Quick Mode applies: if the user pastes a brief and says "just write it," skip the research presentation ceremony: run Phases 1-1.5 quietly, deliver the article, one-line what's-next.
@@ -83,9 +83,9 @@ Save the citation set to the frontmatter's `aio_citations`. Refresh mode diffs a
 
 ## Phase 2: Brief & Structure
 
-Consolidate into a brief (or enrich the one from /keyword-research): keyword + secondaries, intent, content type, audience, unique angle, key points, PAA questions, SERP gap, AI citation gap, internal link targets, CTA.
+Consolidate into a brief (or enrich the one from /bm-keyword-research): keyword + secondaries, intent, content type, audience, unique angle, key points, PAA questions, SERP gap, AI citation gap, internal link targets, CTA.
 
-The brief's core is the **coverage map**, and /keyword-research's briefs already carry one (its `references/coverage-map.md` has the full template and a worked example). Building it here, keep the same bones:
+The brief's core is the **coverage map**, and /bm-keyword-research's briefs already carry one (its `references/coverage-map.md` has the full template and a worked example). Building it here, keep the same bones:
 - every question verbatim, labelled by where it came from (People Also Ask, AI-native, autocomplete, Search Console), and anything you inferred labelled **derived**, never passed off as a real question;
 - an answer shape per question (direct, definition, list, table, steps, comparison), which sets the block an engine can lift;
 - **gaps first**, each with its observed reason: the brand is absent from the observed answers, the cited answers don't actually answer it, or the answer leans on a thin source a solid page could displace. A gap you can't point at isn't one;

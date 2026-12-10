@@ -14,7 +14,7 @@ Load in Phase 4 once a family is NOW, before writing its briefs. Northpeak (sche
 | Content | An answer page or guide that covers the open questions better than what's cited today | /seo-content |
 | Commercial | A money page (service, product, pricing) that the results already reward | /landing-page for a product or pricing page; /local-seo-plan for a local service page |
 | Comparison | A "best X for Y" or "X vs Y" page with an honest verdict | /seo-content |
-| Page generation | A set of pages from one frame ("X for [industry]", "[service] in [town]") | /programmatic-seo, or /service-area-pages for towns |
+| Page generation | A set of pages from one frame ("X for [industry]", "[service] in [town]") | /bm-programmatic-seo, or /service-area-pages for towns |
 | Citation | Getting into the sources the AI answers already draw from (lists, threads, reference sites, press) | /ai-search OPTIMIZE |
 
 Three things cut across every type and get checked on every play: **liftable structure** (answer-first blocks, tables, truthful schema), **entity authority** (one name, consistent facts on every profile and reference source), and **freshness** (a visible date, current numbers).

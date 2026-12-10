@@ -1,5 +1,5 @@
 ---
-name: keyword-research
+name: bm-keyword-research
 description: Maps what people search for and ask about a business as a topic map rather than a 5,000-row keyword list, using free autocomplete and Search Console first, covering both Google searches and the questions people put to AI assistants, going deep only on the topics worth acting on, and ending in ready-to-write briefs. Use when planning content, choosing what to write about, finding content gaps, or building an SEO and AI-search plan, for an online business or a local one.
 when_to_use: keyword research for X, content strategy for X, what should I write about, what topics should I cover, SEO strategy, topic clusters, topic map, content gaps, competitor keywords, content plan, what do people search for in my industry, what questions do customers ask about X
 argument-hint: "[topic, niche, or seed keywords]"
@@ -24,8 +24,8 @@ The unit of this work is the topic, and the win is being the page or the source 
 ## Context
 
 Only if `./brand/`, `./brands/` or `MARKETING.md` exists (nothing to load otherwise), run:
-`python3 ${CLAUDE_SKILL_DIR}/../start-here/scripts/brand_context.py --for keyword-research`
-(`${CLAUDE_SKILL_DIR}` is this skill's folder; outside Claude Code use the folder this file was read from, e.g. `.agents/skills/keyword-research`. If the script or python3 is unavailable, read the brand folder directly: `./brands/<slug>/` when `./brands/active` names one, else `./brand/`; then `MARKETING.md`, `preferences.md` and the files in `reads:`. If none exist, proceed standalone and ask only what you sell, who you serve, the site, and the goal: traffic, leads, sales or authority.)
+`python3 ${CLAUDE_SKILL_DIR}/../start-here/scripts/brand_context.py --for bm-keyword-research`
+(`${CLAUDE_SKILL_DIR}` is this skill's folder; outside Claude Code use the folder this file was read from, e.g. `.agents/skills/bm-keyword-research`. If the script or python3 is unavailable, read the brand folder directly: `./brands/<slug>/` when `./brands/active` names one, else `./brand/`; then `MARKETING.md`, `preferences.md` and the files in `reads:`. If none exist, proceed standalone and ask only what you sell, who you serve, the site, and the goal: traffic, leads, sales or authority.)
 
 Positioning shapes how you write about a topic, never which topics you target. A brand positioned as "the anti-agency" writes about "marketing strategy" with an anti-agency angle. It doesn't target "anti-agency" as a keyword.
 
@@ -145,7 +145,7 @@ Six-circle seeds for the sample plumber: sell ("water heater replacement"), prob
 
 **Type each family.** One type per family, matched to its evidence, with one line on why: **content** (out-answer what's cited), **commercial** (a money page the results already reward), **comparison** ("best X for Y", "X vs Y"), **page generation** (one frame, many pages), or **citation** (the answers lean on outside sources the brand isn't in, so the work is getting into them). The type sets the route. Load `references/topic-plays.md` for the menu, how evidence types the work, and the routes.
 
-**Programmatic check.** A cluster with a substitutable slot, at least 10 slot values with demand evidence, and a dataset that makes each page genuinely different is tagged `route: /programmatic-seo`. Town and service-area variants for a local business are tagged `route: /service-area-pages` instead. Variants that need different arguments per page stay `route: /seo-content`.
+**Programmatic check.** A cluster with a substitutable slot, at least 10 slot values with demand evidence, and a dataset that makes each page genuinely different is tagged `route: /bm-programmatic-seo`. Town and service-area variants for a local business are tagged `route: /service-area-pages` instead. Variants that need different arguments per page stay `route: /seo-content`.
 
 **Validate each family** with Rung 1 and 2 evidence. A family failing two or more checks becomes a single article or drops, however on-brand it feels.
 
@@ -214,7 +214,7 @@ Brief craft that separates a usable brief from a keyword with headers:
 - `must_include` carries the advantage from Phase 3 and the `conversational_targets` as answer blocks.
 - `content_gap` is specific ("no result shows real numbers from a finished project"), never "could be more comprehensive".
 
-For families routed to /programmatic-seo or /service-area-pages, write one routing note instead of briefs: the frame, the slot, the observed examples, the data source, the demand evidence.
+For families routed to /bm-programmatic-seo or /service-area-pages, write one routing note instead of briefs: the frame, the slot, the observed examples, the data source, the demand evidence.
 
 ## Output
 
@@ -242,6 +242,6 @@ How: `${CLAUDE_SKILL_DIR}/../start-here/references/taste-loop.md`.
 ## What's next
 
 - `/seo-content` writes the first NOW piece from its brief (~20 min).
-- `/programmatic-seo` or `/service-area-pages` if a family was routed there.
+- `/bm-programmatic-seo` or `/service-area-pages` if a family was routed there.
 - `/ai-search` if several families showed a citation path, to check who AI assistants name today (~20 min).
 - `/local-seo-plan` for a local business, to decide which services and towns get pages (~30 min).

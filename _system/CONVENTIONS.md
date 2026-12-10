@@ -235,7 +235,7 @@ about 800 to 1,500 words of copy; plan about 1,200 to 2,500; sequence the messag
 - Overwrites: auto-version the old file to `./brand/.history/<file>.<YYYY-MM-DD>.md`,
   then write. Show a 3-line summary of what changed. No y/n interrogation.
 - `voc.md`: verbatim customer language (pains, desires, objections, vocabulary) with
-  source URLs. Written by /audience-research; read by copy, positioning, lead-magnet,
+  source URLs. Written by /bm-audience-research; read by copy, positioning, lead-magnet,
   email. Quote it, don't paraphrase it.
 - `learnings.md` + `assets.md`: append-only. Learnings entries are structured:
   `- [2026-06-10] [email-sequences] subject-pattern=question outperformed curiosity 2.3x
@@ -309,10 +309,10 @@ subscriptions moves to separate credit — routines/workflows recipes should not
 - **Voice:** voice-profile.md platform-adaptations table covers ALL atomizer platforms
   (X, LinkedIn, Instagram, TikTok, YouTube, Threads, Reddit, email). Single markdown
   source; no duplicate JSON block.
-- **VoC:** audience-research owns voc.md; copy/positioning/lead-magnet/email quote it
+- **VoC:** bm-audience-research owns voc.md; copy/positioning/lead-magnet/email quote it
   verbatim ("use their words" now has a data source).
-- **Keywords→content:** keyword-research writes keyword-plan.md + per-cluster briefs
-  (content-brief schema); seo-content and programmatic-seo consume briefs, never re-research
+- **Keywords→content:** bm-keyword-research writes keyword-plan.md + per-cluster briefs
+  (content-brief schema); seo-content and bm-programmatic-seo consume briefs, never re-research
   from scratch.
 - **Learnings:** only /performance-review and explicit user feedback write learnings;
   every generator READS and cites applied priors.

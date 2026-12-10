@@ -30,11 +30,11 @@ single-writer rule remains unchanged.
   brand.yaml              <- manifest (see spec below)
   voice-profile.md        <- /brand-voice
   positioning.md          <- /positioning-angles
-  audience.md             <- /audience-research
-  voc.md                  <- /audience-research (verbatim customer language)
+  audience.md             <- /bm-audience-research
+  voc.md                  <- /bm-audience-research (verbatim customer language)
   competitors.md          <- /competitive-intel
   creative-kit.md         <- /creative setup
-  keyword-plan.md         <- /keyword-research
+  keyword-plan.md         <- /bm-keyword-research
   stack.md                <- /start-here (tools, keys, MCP servers)
   preferences.md          <- user-authored standing preferences
   algo-cache.md           <- any skill (dated platform facts, TTL'd)
@@ -92,8 +92,8 @@ brand:
 files:
   voice-profile.md:  { updated: 2026-06-08, owner: brand-voice }
   positioning.md:    { updated: 2026-06-10, owner: positioning-angles }
-  audience.md:       { updated: 2026-05-14, owner: audience-research }
-  voc.md:            { updated: 2026-05-14, owner: audience-research }
+  audience.md:       { updated: 2026-05-14, owner: bm-audience-research }
+  voc.md:            { updated: 2026-05-14, owner: bm-audience-research }
   stack.md:          { updated: 2026-05-02, owner: start-here }
   preferences.md:    { updated: 2026-06-10, owner: start-here }
 
@@ -262,14 +262,14 @@ Generators read PRIORS first; raw entries are the evidence trail beneath them.
 
 ## voc.md: voice of customer
 
-Owned by /audience-research. Verbatim customer language with provenance: quoted, never
+Owned by /bm-audience-research. Verbatim customer language with provenance: quoted, never
 paraphrased, by /direct-response-copy, /positioning-angles, /lead-magnet, and
 /email-sequences ("use their words" with a data source). Schema:
 `schemas/voc.schema.json` (in this folder).
 
 ```markdown
 # Voice of Customer
-## Last Updated: 2026-06-10 by /audience-research
+## Last Updated: 2026-06-10 by /bm-audience-research
 
 ## Pains
 - "I'm spending my whole Sunday building proposals that don't even get answered" · https://reddit.com/r/freelance/... (2026-05-22)

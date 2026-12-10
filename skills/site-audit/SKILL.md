@@ -201,7 +201,7 @@ Judgment for the close calls:
 - **Pick five to ten.** A healthy site may have three; say so and stop. Padding the list
   hides the items that matter.
 - **When rank is the real problem**, technical fixes won't produce AI citations or
-  traffic. Say so and route to `/keyword-research` or `/local-seo-plan`.
+  traffic. Say so and route to `/bm-keyword-research` or `/local-seo-plan`.
 
 Hard rules: never call something broken without the observation behind it; never present
 "couldn't check" as fine; never invent traffic, revenue or ranking impact; never promise
@@ -286,7 +286,7 @@ How: `${CLAUDE_SKILL_DIR}/../start-here/references/taste-loop.md`.
 
 - `/ai-search`: now that crawlers can reach the site, check whether ChatGPT, Perplexity
   and Google's AI actually name and cite the business (~20 min)
-- `/keyword-research`: when the pages are sound but nothing ranks, find what the site
+- `/bm-keyword-research`: when the pages are sound but nothing ranks, find what the site
   should be ranking for (~15 min)
 - `/local-seo-plan`: for a local business, decide which service and town pages to build,
   merge or drop (~30 min)

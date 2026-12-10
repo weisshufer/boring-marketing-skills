@@ -174,7 +174,7 @@ Append one line to `./brand/assets.md`. In chat: the read, the share-of-model ta
 
 Run the audit's fix plan in leverage order. Load `references/aeo-judgment.md` before recommending anything. If no audit exists, run Phases 1 to 3 compressed (about 10 questions, no competitor diagnosis) first.
 
-Fix before you build: improving two pages that already rank is often the whole month's recommendation, and it's a real deliverable. When the findings cluster on one topic, the fixes below are one play, not separate tasks: citation earning aimed at the sources the answers use, the page or pages, and the structural work, sequenced by leverage (/keyword-research's `references/topic-plays.md` has the composition rules).
+Fix before you build: improving two pages that already rank is often the whole month's recommendation, and it's a real deliverable. When the findings cluster on one topic, the fixes below are one play, not separate tasks: citation earning aimed at the sources the answers use, the page or pages, and the structural work, sequenced by leverage (/bm-keyword-research's `references/topic-plays.md` has the composition rules).
 
 ### Fix 1. A citable asset (highest leverage per piece)
 
@@ -256,4 +256,4 @@ How: `${CLAUDE_SKILL_DIR}/../start-here/references/taste-loop.md`.
 - `/seo-content` for every gap question with no candidate page (~30 min per piece).
 - `/google-business-profile` and `/reviews` for a local business whose answers lean on the profile and reviews (~20 min each).
 - `/competitive-intel` if one competitor dominates the citation table (~20 min).
-- `/keyword-research` if the question set came from positioning alone (~20 min).
+- `/bm-keyword-research` if the question set came from positioning alone (~20 min).

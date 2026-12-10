@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://github.com/boringmarketer/boring-marketing-skills/blob/main/skills/start-here/references/schemas/content-brief.schema.json",
   "title": "Content Brief",
-  "description": "Structured brief for an individual content piece, produced by /keyword-research and consumed by /seo-content. Contains target keyword, SERP analysis data, recommended structure, and writing guidelines. Enables automated handoff from keyword planning to content production.",
+  "description": "Structured brief for an individual content piece, produced by /bm-keyword-research and consumed by /seo-content. Contains target keyword, SERP analysis data, recommended structure, and writing guidelines. Enables automated handoff from keyword planning to content production.",
   "type": "object",
   "required": [
     "title",
@@ -35,7 +35,7 @@
     },
     "created_by": {
       "type": "string",
-      "description": "The skill that created this brief, typically '/keyword-research'."
+      "description": "The skill that created this brief, typically '/bm-keyword-research'."
     },
     "cluster_ref": {
       "type": "string",

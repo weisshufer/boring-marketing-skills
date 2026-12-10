@@ -10,7 +10,7 @@ Every skill works without these. When you want more, this is the stack we run, o
 |---|---|---|---|---|
 | Web search for agents | Exa | Free tier, then pay as you go | `EXA_API_KEY` | research skills, `ai-search`, `competitive-intel` |
 | Read, crawl and extract pages | Firecrawl | Free tier, then plans | `FIRECRAWL_API_KEY` | research skills, `first-screen-check`, `site-audit` |
-| Search volumes, SERPs, keyword data | DataForSEO | Pay as you go | `DATAFORSEO_LOGIN`, `DATAFORSEO_PASSWORD` | `keyword-research`, `local-seo-plan`, `programmatic-seo` |
+| Search volumes, SERPs, keyword data | DataForSEO | Pay as you go | `DATAFORSEO_LOGIN`, `DATAFORSEO_PASSWORD` | `bm-keyword-research`, `local-seo-plan`, `bm-programmatic-seo` |
 | Images and GIFs | GPT Image 2.6 (OpenAI) | Pay per image | `OPENAI_API_KEY` or `REPLICATE_API_TOKEN` | `creative` |
 | Video | Seedance 2.5 (ByteDance) via Higgsfield or Replicate | Pay per clip | `HF_API_KEY_ID` + `HF_API_KEY_SECRET`, or `REPLICATE_API_TOKEN` | `creative` |
 | Presenter and UGC-style ad video, fast static ad formats | Higgsfield Marketing Studio (CLI: `npm i -g @higgsfield/cli`, then `higgsfield auth login`) | Plans with credits | Higgsfield login | `creative` |
@@ -33,21 +33,21 @@ To see what is live right now, say "what should I add" to `/start-here` (or run 
 ## Web scraping (`web-scrape`): Firecrawl (`FIRECRAWL_API_KEY`)
 - Unlocks: full-page, JS-rendered reads for every research skill (onboarding, audits, competitor teardowns, keyword SERP checks).
 - Without it: Claude Code's WebFetch reads pages as summaries; results are labelled accordingly.
-- Used by: /start-here, /brand-voice, /positioning-angles, /audience-research, /competitive-intel, /keyword-research, /seo-content, /ai-search, /landing-page, /programmatic-seo, /google-business-profile, /local-seo-plan, /service-area-pages, /reviews, /first-screen-check, /find-local-clients, /pitch-the-fix, /long-form-article, /site-audit
+- Used by: /start-here, /brand-voice, /positioning-angles, /bm-audience-research, /competitive-intel, /bm-keyword-research, /seo-content, /ai-search, /landing-page, /bm-programmatic-seo, /google-business-profile, /local-seo-plan, /service-area-pages, /reviews, /first-screen-check, /find-local-clients, /pitch-the-fix, /long-form-article, /site-audit
 - Cost: free tier of 1,000 credits a month with no card; Hobby from $16 a month (billed yearly) for 5,000 credits; top-ups in $5 batches. A full onboarding is a few hundred page reads. [1]
 - Get it: firecrawl.dev → sign up → https://www.firecrawl.dev/app/api-keys
 
 ## Web search (`web-search`): built in
 - Unlocks: live search-result checks (what ranks today, People Also Ask, autocomplete, recent platform changes).
 - Without it: nothing to add in Claude Code, Codex or Cursor, which all search the web. An agent without web search falls back to model knowledge and says so.
-- Used by: /keyword-research, /seo-content, /competitive-intel, /ai-search, /positioning-angles, /lead-magnet, /google-business-profile, /local-seo-plan, /reviews, /find-local-clients, /long-form-article
+- Used by: /bm-keyword-research, /seo-content, /competitive-intel, /ai-search, /positioning-angles, /lead-magnet, /google-business-profile, /local-seo-plan, /reviews, /find-local-clients, /long-form-article
 - Cost: none. Included with your agent.
 - Get it: nothing to do.
 
 ## Social data (`social-data`): ScrapeCreators (`SCRAPECREATORS_API_KEY`)
 - Unlocks: real posts, comments, profiles, transcripts and ad-library entries for audience research, competitor recon and social canon extraction, instead of whatever a public page shows a logged-out reader.
 - Without it: WebFetch reads the public pages it can reach; samples are smaller and labelled as such.
-- Used by: /audience-research, /competitive-intel, /social-content, /content-atomizer
+- Used by: /bm-audience-research, /competitive-intel, /social-content, /content-atomizer
 - Platforms verified 2026-09-02 at https://docs.scrapecreators.com: Reddit (subreddits, posts, comments, search), X (profiles, posts, transcripts, communities), Instagram (profile, posts, reels, transcripts, search, comments), TikTok (profile, videos, transcripts, search, trending, comments, followers), YouTube (channel, videos, transcripts, search, playlists, shorts), LinkedIn (profiles, companies, posts), Threads (profiles, posts, search), Facebook (profile, posts, reels, groups), Bluesky, Pinterest, Telegram, and the Facebook, TikTok, Google and LinkedIn ad libraries. The skills only call endpoints that appear in those docs.
 - Cost: pay-as-you-go credits that never expire; 100 free credits with no card; from $47 for 25,000 credits (about $1.88 per 1,000 requests). One request is one credit on most endpoints; cached results are free. [2]
 - Get it: scrapecreators.com → sign up → the key is on your dashboard.
@@ -71,14 +71,14 @@ Nothing is ever sent on your behalf: a push creates drafts, and the skill asks f
 ## Analytics (`analytics`): GA4 service account or PostHog, read-only
 - Unlocks: /performance-review pulls your real traffic and conversion numbers instead of waiting for a pasted export, and writes what it learns to `./brand/learnings.md` for every other skill to use.
 - Without it: paste a CSV export or a dashboard screenshot; the review runs on that.
-- Used by: /performance-review, /keyword-research, /ads-incrementality-check
+- Used by: /performance-review, /bm-keyword-research, /ads-incrementality-check
 - Cost: GA4's API is free with your Google account. PostHog is free up to 1 million events a month and pay-as-you-go after; usage stops at the free limit unless you add a card, so there are no surprise bills. [6]
 - Get it: GA4 → create a service account in Google Cloud, download its JSON key, set `GOOGLE_APPLICATION_CREDENTIALS` to the file path, and add the service-account email as a Viewer on your GA4 property (set `GA4_PROPERTY_ID`). PostHog → https://us.posthog.com/settings/user-api-keys → `POSTHOG_API_KEY` (+ `POSTHOG_PROJECT_ID`).
 
 ## Search Console (`search-console`): Google service account
 - Unlocks: your real queries, impressions and click-through rates feed keyword research, content refreshes and the monthly review.
 - Without it: keyword work uses live search checks and model-knowledge estimates, labelled as such.
-- Used by: /performance-review, /seo-content, /keyword-research, /local-seo-plan, /service-area-pages, /site-audit
+- Used by: /performance-review, /seo-content, /bm-keyword-research, /local-seo-plan, /service-area-pages, /site-audit
 - Cost: free with your Google account.
 - Get it: the same service account as GA4 (`GOOGLE_APPLICATION_CREDENTIALS`); add its email as a user on your Search Console property and set `GSC_SITE_URL`.
 
@@ -118,7 +118,7 @@ Scheduling is the only action here that touches a live account. The skill always
 ## One connection for many apps: Composio (`COMPOSIO_API_KEY`)
 - Unlocks: one account that holds the sign-ins for many apps at once. Composio manages the OAuth and exposes the apps to Claude Code as an MCP server, so you connect once instead of collecting a key per platform. Verified 2026-09-02 in its toolkit directory (1,000+ apps; 1,452 toolkits listed that day): Kit, beehiiv, Mailchimp and HubSpot (email platform); Google Analytics and PostHog (analytics); Google Search Console (search-console); Meta Ads and Google Ads (ads); Buffer (scheduling); X (social-api; Composio stopped supplying its own X credentials in February 2026, so you bring your own X developer app and X's pay-per-use pricing still applies). Not seen: Hootsuite.
 - Without it: nothing changes; every toolset above works with its own native key or at baseline.
-- Used by: any skill in the sections above whose toolset has no native key set: /email-sequences, /newsletter, /performance-review, /keyword-research, /seo-content, /paid-ads, /social-content, /content-atomizer.
+- Used by: any skill in the sections above whose toolset has no native key set: /email-sequences, /newsletter, /performance-review, /bm-keyword-research, /seo-content, /paid-ads, /social-content, /content-atomizer.
 - Cost: free tier of 100,000 tool calls a month with unlimited connected accounts and no card; Pro from $29 a month; hard caps so there are no surprise bills. The apps behind it keep their own pricing. [10]
 - Get it: simplest route is `claude mcp add --transport http composio https://connect.composio.dev/mcp`, then finish the sign-in it opens; no key is needed for that route (the command form is from Composio's Claude Code page and the URL from its Claude setup page). For the key-based route, create `COMPOSIO_API_KEY` at https://dashboard.composio.dev and put it in `.env`.
 - How it fits: if you'd rather not manage five keys, connect Composio once; the skills treat it as the provider for any toolset above that has no native key. Native keys win when both exist.
@@ -137,9 +137,9 @@ Scheduling is the only action here that touches a live account. The skill always
 - Cost: free. Any phone system or CRM that exports a CSV (date, time, caller, answered or missed, duration).
 
 ## Search volumes: DataForSEO (optional, paid)
-- Unlocks: real monthly search volumes for /keyword-research and /local-seo-plan, instead of autocomplete and live search checks.
+- Unlocks: real monthly search volumes for /bm-keyword-research and /local-seo-plan, instead of autocomplete and live search checks.
 - Without it: the free path (Google autocomplete, live results, People Also Ask, and Search Console if connected) ranks topics without volumes, and any volume is labelled as an estimate to verify before you spend on it.
-- Used by: /keyword-research, /local-seo-plan
+- Used by: /bm-keyword-research, /local-seo-plan
 - Cost (checked 2026-11-13): pay as you go with no subscription; $50 minimum top-up that does not expire, plus a $1 trial credit on sign-up. [11]
 - Get it: app.dataforseo.com → register → API login and password in the dashboard.
 

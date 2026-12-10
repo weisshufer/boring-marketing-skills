@@ -101,8 +101,8 @@ Give every set of close variants one group id. "water heater repair", "hot water
 ## Phase 5. Read demand correctly
 
 **Free path.**
-- Autocomplete for each service in its city and near-me forms, using keyword-research's script:
-  `python3 ${CLAUDE_SKILL_DIR}/../keyword-research/scripts/suggest.py "water heater repair dallas" --mode base,questions --format json`
+- Autocomplete for each service in its city and near-me forms, using bm-keyword-research's script:
+  `python3 ${CLAUDE_SKILL_DIR}/../bm-keyword-research/scripts/suggest.py "water heater repair dallas" --mode base,questions --format json`
   (If that sibling skill isn't installed, curl `https://suggestqueries.google.com/complete/search?client=firefox&q=<phrase>` per phrase.)
 - The Search Console export. Use query-only totals for the property and page-by-query rows to see which page owns which query and where two pages compete.
 - Google Ads Keyword Planner, free with an Ads account, shows volume ranges by location.

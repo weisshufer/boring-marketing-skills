@@ -31,7 +31,7 @@ to skills. ~15-25 min plus the fixes. For a local business with ads, add
 
 ### Programmatic SEO ("a page for every X")
 ```
-/keyword-research (validate the pattern and the modifier set) → /programmatic-seo
+/bm-keyword-research (validate the pattern and the modifier set) → /bm-programmatic-seo
 ```
 Validating the pattern is cheap insurance before generating 200 pages. ~30-45 min. A
 local business wanting a page per town goes to /local-seo-plan then /service-area-pages

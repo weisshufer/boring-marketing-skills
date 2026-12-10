@@ -1,4 +1,4 @@
-> **DACH fork** of [boringmarketer/boring-marketing-skills](https://github.com/boringmarketer/boring-marketing-skills) (MIT). Branch `dach`. Changes so far: `find-local-clients`, `pitch-the-fix` and `start-here` are adapted for Germany, Austria and Switzerland (sources, owner lookup, UWG/DSGVO outreach rules, letter instead of cold email, output in the input language). The other skills are unchanged and still carry US examples. The outreach rules are not legal advice and have not been reviewed by a lawyer. Original text below.
+> **DACH fork** of [boringmarketer/boring-marketing-skills](https://github.com/boringmarketer/boring-marketing-skills) (MIT). Branch `dach`. Changes so far: `find-local-clients`, `pitch-the-fix` and `start-here` are adapted for Germany, Austria and Switzerland (sources, owner lookup, UWG/DSGVO outreach rules, letter instead of cold email, output in the input language). The other skills are unchanged and still carry US examples. The outreach rules are not legal advice and have not been reviewed by a lawyer. Three skills carry a `bm-` prefix (`bm-audience-research`, `bm-keyword-research`, `bm-programmatic-seo`): their old names collided with skills from other packs installed in the same Hermes, so routing picked the wrong skill. Changes so far also include `landing-page`, `positioning-angles`, `bm-audience-research` and `performance-review` (DACH copy rules, euros, DACH sources). Original text below.
 
 # Boring Marketing Skills
 
@@ -38,7 +38,7 @@ Grouped by stage, in the order a customer meets a business.
 | `start-here` | Reads the business (yours or a client's), writes the brand files, and routes you to the next skill |
 | `brand-voice` | Pulls the voice from the site and reviews so every page and post sounds like the business |
 | `positioning-angles` | Finds the angle and the offer that make them the obvious call |
-| `audience-research` | Reads reviews, forums and competitors for the words customers actually use |
+| `bm-audience-research` | Reads reviews, forums and competitors for the words customers actually use |
 | `competitive-intel` | Sizes up the rivals that show up first, including what their customers complain about |
 
 ### Get found
@@ -50,9 +50,9 @@ Grouped by stage, in the order a customer meets a business.
 | `service-area-pages` | Writes town and service pages that aren't the same page with the city swapped |
 | `ai-search` | Checks whether ChatGPT, Perplexity and Google's AI name the business, and what to fix if they don't |
 | `site-audit` | Crawls the site like Google and the AI crawlers do and ranks the few technical fixes that stop it being found |
-| `keyword-research` | Maps what people search, from free autocomplete data, as topics instead of a 5,000-row list |
+| `bm-keyword-research` | Maps what people search, from free autocomplete data, as topics instead of a 5,000-row list |
 | `seo-content` | Writes the articles and guides that answer those searches |
-| `programmatic-seo` | Builds many pages from one template and a data set, without thin pages |
+| `bm-programmatic-seo` | Builds many pages from one template and a data set, without thin pages |
 
 ### Get chosen
 

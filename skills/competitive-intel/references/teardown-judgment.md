@@ -68,7 +68,7 @@ G2/Capterra/Reddit complaints about a competitor are a pre-validated backlog: ea
 - **Weight by recurrence × recency × tier.** One angry review is noise. The same complaint across 5+ reviews in the last year, from the competitor's core tier, is a structural gap they likely *can't* fix (it's usually downstream of an architecture or pricing decision).
 - **Sort complaints into "won't fix" vs "haven't fixed."** "Too expensive for small teams," "too complex," "support is slow since they grew" are strategy-level: fixing them would break their model. Those are yours. "Missing X integration" is a sprint away, so don't build positioning on it.
 - **Praise is as useful as complaints:** what reviewers love about them is saturated territory (they own it); what reviewers love *despite* ("great product, awful onboarding") hands you the wedge message verbatim.
-- Pull the complaint language verbatim into the evidence. It's pre-made VoC and the exact phrasing `/positioning-angles` and `/direct-response-copy` should echo. Flag it for `/audience-research` to mine deeper.
+- Pull the complaint language verbatim into the evidence. It's pre-made VoC and the exact phrasing `/positioning-angles` and `/direct-response-copy` should echo. Flag it for `/bm-audience-research` to mine deeper.
 
 ## Synthesis discipline
 

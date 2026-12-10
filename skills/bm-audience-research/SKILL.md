@@ -1,5 +1,5 @@
 ---
-name: audience-research
+name: bm-audience-research
 description: Mine where your audience actually talks (reviews, Reddit, YouTube comments, communities) and produce two brand files, audience.md (segments, awareness, jobs-to-be-done, watering holes) and voc.md (verbatim pain/desire/objection language with sources). Use it before positioning or copy work, when launching into a new market, or when copy keeps missing because nobody knows how customers actually describe the problem.
 when_to_use: research my audience, who is my audience, voice of customer, what do customers say, mine reviews, customer language, refresh my audience research, why isn't my copy landing, audience for X
 argument-hint: "[product URL or description; optionally 'refresh' to diff against existing research]"
@@ -28,7 +28,7 @@ of you argues for different sources or sequence, take them and say why.
 ## Context
 
 Only if `./brand/`, `./brands/` or `MARKETING.md` exists (nothing to load otherwise), run:
-`python3 ${CLAUDE_SKILL_DIR}/../start-here/scripts/brand_context.py --for audience-research`
+`python3 ${CLAUDE_SKILL_DIR}/../start-here/scripts/brand_context.py --for bm-audience-research`
 (If the script or python3 is unavailable, read the files named in `reads:` directly,
 section-anchored where specified. If none exist, proceed standalone. Ask only for what
 the task strictly requires.)

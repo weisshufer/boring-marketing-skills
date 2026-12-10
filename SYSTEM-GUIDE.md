@@ -53,11 +53,11 @@ Everything lives in your project folder, not in the skill install. Updates never
 | `brand.yaml` | `/start-here`, then any skill that updates a profile file | Manifest: name, URL, business facts (category, services; for a local business the phone, town, service area and rating as seen), which files exist, when each changed, active campaigns. Every skill sees the business facts. |
 | `voice-profile.md` | `/start-here` (lite), `/brand-voice` | How you sound: tone, sentence length, vocabulary, platform adaptations |
 | `positioning.md` | `/start-here` (lite), `/positioning-angles` | What you promise now, the chosen angle, runners-up |
-| `audience.md` | `/start-here` (lite), `/audience-research` | Segments, pain language, buying triggers |
-| `voc.md` | `/start-here` (lite), `/audience-research` | Verbatim customer quotes with source URLs; copy skills quote it, never paraphrase |
+| `audience.md` | `/start-here` (lite), `/bm-audience-research` | Segments, pain language, buying triggers |
+| `voc.md` | `/start-here` (lite), `/bm-audience-research` | Verbatim customer quotes with source URLs; copy skills quote it, never paraphrase |
 | `competitors.md` | `/start-here` (lite), `/competitive-intel` | Who shows up first, exploitable gaps, a watch baseline |
 | `creative-kit.md` | `/creative` | Visual identity: colours, type, style, reference images |
-| `keyword-plan.md` | `/keyword-research` | Topic clusters and their priorities |
+| `keyword-plan.md` | `/bm-keyword-research` | Topic clusters and their priorities |
 | `social-canon.md` | `/social-content` | Your own best posts and the patterns behind them |
 | `stack.md` | `/start-here` | Your goal (line 1) and which tools and keys are connected (names only, never values) |
 | `preferences.md` | `/start-here`, or you | Standing preferences: banned phrases, channels you refuse, review rules, budget ceilings |
@@ -201,7 +201,7 @@ tool, and when a skill names a paid tool it gives the free way too.
 | Job | What we use | Used by |
 |---|---|---|
 | Web search, page reads | Exa, Firecrawl | the research skills, `ai-search`, `first-screen-check`, `site-audit` |
-| Search volumes, SERPs | DataForSEO (treg as the one-key alternative) | `keyword-research`, `local-seo-plan`, `programmatic-seo` |
+| Search volumes, SERPs | DataForSEO (treg as the one-key alternative) | `bm-keyword-research`, `local-seo-plan`, `bm-programmatic-seo` |
 | Images, video, voiceover | GPT Image, Seedance 2.5 via Higgsfield or Replicate, ElevenLabs | `creative` |
 | Meta and Google ads | Meta's official Ads MCP server and Ads CLI, Google Ads API | `meta-ads`, `paid-ads`, `google-ads-tracking` |
 | Posting and scheduling | Zernio (Buffer for a few free channels) | `social-content`, `content-atomizer`, `google-business-profile` |

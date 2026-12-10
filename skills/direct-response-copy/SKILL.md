@@ -72,7 +72,7 @@ best headlines are usually found, often verbatim, in customer language.
    competitor and review pages a keyword search misses (free tier, then pay as you go).
    Without them the free tools read what they can reach. Park findings in `./campaigns/{name}/brief.md` (full runs only).
 3. **If neither exists**, write from the user's input, label the deliverable
-   `Data: MODEL KNOWLEDGE (verify claims before spending)`, and suggest /audience-research
+   `Data: MODEL KNOWLEDGE (verify claims before spending)`, and suggest /bm-audience-research
    to build voc.md. Point at `preferences.md` or `MARKETING.md` for banned words by name;
    never restate a banned phrase.
 

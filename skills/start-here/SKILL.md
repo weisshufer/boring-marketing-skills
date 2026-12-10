@@ -116,12 +116,12 @@ signal, not a regex.
 | **Foundation (any business)** | | |
 | /brand-voice | Falsifiable voice profile from real content | "sounds generic", "make it sound like us" |
 | /positioning-angles | Angles and the offer, one starred, plus the ad matrix | "how do I position", "what's the hook", "not converting" |
-| /audience-research | Reviews, forums and threads mined for verbatim customer words | "what do customers say", "who is my audience" |
+| /bm-audience-research | Reviews, forums and threads mined for verbatim customer words | "what do customers say", "who is my audience" |
 | /competitive-intel | Teardowns of the rivals that show up first, incl. their complaints | "who am I up against", "what are they charging" |
 | **Search and content** | | |
-| /keyword-research | What people search, as topics, from free autocomplete data | "what should I write about", content plan |
+| /bm-keyword-research | What people search, as topics, from free autocomplete data | "what should I write about", content plan |
 | /seo-content | Articles that rank and get cited by AI answers | "write an article about", "refresh this post" |
-| /programmatic-seo | Many pages from one template and a real data set | "a page for every integration/city/competitor" |
+| /bm-programmatic-seo | Many pages from one template and a real data set | "a page for every integration/city/competitor" |
 | /ai-search | Whether ChatGPT, Perplexity and Google's AI name you, and fixes | "am I in ChatGPT", "why does AI recommend them" |
 | /long-form-article | A long guide with real numbers and named sources, any byline | "write a long guide", "an X article", "a playbook post" |
 | **Pages and copy** | | |
@@ -159,9 +159,9 @@ Close calls:
   in but get missed → /speed-to-lead; nobody calls from the site → /first-screen-check.
 - "Not showing up on Google": the map pack → /google-business-profile; the plain results
   → /local-seo-plan, then /service-area-pages. A big data set per page →
-  /programmatic-seo; one page per real town → /service-area-pages.
+  /bm-programmatic-seo; one page per real town → /service-area-pages.
 - "Reviews": getting and answering them → /reviews; mining them for customer words →
-  /audience-research.
+  /bm-audience-research.
 - A compound request ("a post and the emails from it") is a workflow, not a route to its
   first skill.
 
@@ -239,7 +239,7 @@ evidence. Common reads:
   /first-screen-check (local) or /landing-page teardown (anyone).
 - Running Google Ads and unsure what counts as a conversion → /google-ads-tracking.
 - A vague promise in a crowded field → /positioning-angles.
-- Relies on search and has little content → /keyword-research; asks about AI answers →
+- Relies on search and has little content → /bm-keyword-research; asks about AI answers →
   /ai-search.
 - A list or leads with no follow-up → /email-sequences or /speed-to-lead.
 
@@ -251,7 +251,7 @@ and label the files.
 
 On "deep" (or when the user asks for full research), load
 `references/deep-foundation.md` and follow it: four research agents in parallel
-(/brand-voice, /positioning-angles, /audience-research, /competitive-intel), each
+(/brand-voice, /positioning-angles, /bm-audience-research, /competitive-intel), each
 upgrading its lite file (old copies auto-version to `.history/`), then the Brand
 Foundation Report and one correction pass. Set `depth: deep` in `brand.yaml`. Offer deep
 when a launch, a rebrand or a big ad spend rides on the foundation; never run it
@@ -416,7 +416,7 @@ next skill's `reads:` needs plus the prior step's key outputs.
 | Win Clients (`clients`) | /find-local-clients → /pitch-the-fix | ~20-30 min |
 | I Need Leads (`leads`) | /lead-magnet → (parallel: /landing-page + /email-sequences welcome) → /content-atomizer | ~20-30 min |
 | Launch (`launch`) | /positioning-angles (skip if fresh) → (parallel: /landing-page + /creative) → (parallel: /email-sequences + /content-atomizer + /paid-ads) | ~20-30 min |
-| Content Engine (`traffic`) | /keyword-research → /seo-content → (parallel: /content-atomizer + /newsletter) | ~25-35 min |
+| Content Engine (`traffic`) | /bm-keyword-research → /seo-content → (parallel: /content-atomizer + /newsletter) | ~25-35 min |
 | Fix Conversion (`convert`) | /positioning-angles → /direct-response-copy → /email-sequences | ~25 min |
 | Build Authority (`authority`) | /brand-voice → (parallel: /social-content + /newsletter) → /content-atomizer | ~25 min |
 

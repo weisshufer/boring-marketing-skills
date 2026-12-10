@@ -229,7 +229,7 @@ Length: plan budget, about 1,200 to 2,500 words, the reply drafts included.
 
 Append one line to `./brand/assets.md` when a brand folder exists. The rival complaint
 quotes are good customer language; offer to add them to `voc.md` through
-`/audience-research`, which owns that file. Then the chat summary: the stall, the top
+`/bm-audience-research`, which owns that file. Then the chat summary: the stall, the top
 fixes, **Files saved**, **What's next**.
 
 ## When the user edits your work

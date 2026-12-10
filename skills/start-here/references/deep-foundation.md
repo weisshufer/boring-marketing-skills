@@ -49,7 +49,7 @@ Each agent gets this brief, adapted per row:
 |---|---|---|
 | Voice extraction | /brand-voice Auto-Scrape mode | voice-profile.md |
 | Positioning landscape | /positioning-angles competitive fan-out, 3-5 angles, star one | positioning.md |
-| Audience and customer words | /audience-research review and community mining | audience.md, voc.md |
+| Audience and customer words | /bm-audience-research review and community mining | audience.md, voc.md |
 | Competitor scan | /competitive-intel teardown of 3-6 competitors from the category | competitors.md |
 
 For a local business, add to the briefs: the competitor set is the map pack and top

@@ -397,7 +397,7 @@ Per `start-here/references/output-format.md`:
 5. **What's next:**
    - `/positioning-angles`: the voice now has a spine; find the angle it should argue
      (~10 min)
-   - `/audience-research`: if audience.md was missing, the jargon-level calls were
+   - `/bm-audience-research`: if audience.md was missing, the jargon-level calls were
      inferred (~15 min)
    - `/direct-response-copy` or `/content-atomizer`: first real use; both read this
      profile (~15 min)

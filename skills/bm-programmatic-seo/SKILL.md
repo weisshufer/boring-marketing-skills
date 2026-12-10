@@ -1,5 +1,5 @@
 ---
-name: programmatic-seo
+name: bm-programmatic-seo
 description: Validate, build, and ship a programmatic SEO library (one template × one dataset → 50-500 pages that each earn their existence with unique data). Use when a keyword pattern repeats across a modifier set (x for [industry], [city] x, x vs y, x alternatives, x integrations) and pages should be generated from data instead of written one at a time. A local service business that wants town or service-area pages uses /service-area-pages instead.
 when_to_use: programmatic seo, pseo, generate pages from data, build 100 landing pages, integration pages, comparison pages, data-driven location pages, alternatives pages, glossary pages, template pages, scale seo pages
 argument-hint: "[keyword pattern or cluster, e.g. 'crm for [industry]']"
@@ -26,9 +26,9 @@ data-honesty bars don't flex.
 ## Context
 
 Only if `./brand/`, `./brands/` or `MARKETING.md` exists (nothing to load otherwise), run:
-`python3 ${CLAUDE_SKILL_DIR}/../start-here/scripts/brand_context.py --for programmatic-seo`
+`python3 ${CLAUDE_SKILL_DIR}/../start-here/scripts/brand_context.py --for bm-programmatic-seo`
 (`${CLAUDE_SKILL_DIR}` is this skill's folder; outside Claude Code use the folder this
-file was read from, e.g. `.agents/skills/programmatic-seo`. If the script or python3 is
+file was read from, e.g. `.agents/skills/bm-programmatic-seo`. If the script or python3 is
 unavailable, read the brand folder directly: `./brands/<slug>/` when `./brands/active`
 names one, else `./brand/`; then `MARKETING.md`, `preferences.md` and the files in
 `reads:`. If none exist, proceed standalone and ask only for the keyword pattern and
@@ -36,7 +36,7 @@ what the business sells.)
 
 ## Entry points
 
-- **From /keyword-research:** a cluster brief marked pseo-shaped arrives with the
+- **From /bm-keyword-research:** a cluster brief marked pseo-shaped arrives with the
   pattern, modifier candidates, and SERP notes. Skip straight to Phase 1's anti-doorway
   and dataset tests; the modifier-spread evidence is already in the brief.
 - **Standalone:** the user names a pattern ("a page for every Shopify app we integrate
@@ -284,7 +284,7 @@ A NO verdict still ships `validation.md`; a documented kill is a deliverable.
   recommends (~30 min)
 - /performance-review: schedule the monthly GSC pattern check + 60-day cull pass
   (~10 min)
-- /keyword-research: mine the next pseo-shaped cluster once batch 1 is indexing
+- /bm-keyword-research: mine the next pseo-shaped cluster once batch 1 is indexing
   (~20 min)
 - /ai-search: share-of-model audit for the modifier queries this library targets
   (~15 min)

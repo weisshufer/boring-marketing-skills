@@ -36,7 +36,7 @@ GOAL_SEQUENCES = {
         [
             [
                 (
-                    "keyword-research",
+                    "bm-keyword-research",
                     "Find and prioritize what's worth ranking for before writing anything",
                 )
             ],
@@ -171,7 +171,7 @@ GOAL_SEQUENCES = {
                     "Competitive fan-out → 3-5 angles, star one",
                 ),
                 (
-                    "audience-research",
+                    "bm-audience-research",
                     "Mine reviews/communities → audience + verbatim VoC",
                 ),
                 ("competitive-intel", "Teardown of 3-6 competitors"),
@@ -268,12 +268,12 @@ GOAL_SEQUENCES = {
 FOUNDATION_OWNER = {
     "voice-profile": "brand-voice",
     "positioning": "positioning-angles",
-    "audience": "audience-research",
-    "voc": "audience-research",
+    "audience": "bm-audience-research",
+    "voc": "bm-audience-research",
     "competitors": "competitive-intel",
 }
 OTHER_PRODUCER = {
-    "keyword-plan": "keyword-research",
+    "keyword-plan": "bm-keyword-research",
     "creative-kit": "creative",
     "social-canon": "social-content",
 }
@@ -287,7 +287,7 @@ IGNORED_INPUTS = {
 FOUNDATION_ORDER = [
     "brand-voice",
     "positioning-angles",
-    "audience-research",
+    "bm-audience-research",
     "competitive-intel",
 ]
 FRESH_DAYS = 30
@@ -298,13 +298,13 @@ CAP_ENHANCES = {
     "web-scrape": [
         "brand-voice",
         "positioning-angles",
-        "audience-research",
+        "bm-audience-research",
         "competitive-intel",
-        "keyword-research",
+        "bm-keyword-research",
         "seo-content",
         "ai-search",
         "landing-page",
-        "programmatic-seo",
+        "bm-programmatic-seo",
         "start-here",
         "google-business-profile",
         "local-seo-plan",
@@ -317,7 +317,7 @@ CAP_ENHANCES = {
         "site-audit",
     ],
     "web-search": [
-        "keyword-research",
+        "bm-keyword-research",
         "seo-content",
         "competitive-intel",
         "ai-search",
@@ -330,18 +330,18 @@ CAP_ENHANCES = {
         "long-form-article",
     ],
     "social-data": [
-        "audience-research",
+        "bm-audience-research",
         "competitive-intel",
         "social-content",
         "content-atomizer",
     ],
     "creative": ["creative", "paid-ads", "landing-page", "meta-ads"],
     "esp": ["email-sequences", "newsletter", "lead-magnet"],
-    "analytics": ["performance-review", "keyword-research", "ads-incrementality-check"],
+    "analytics": ["performance-review", "bm-keyword-research", "ads-incrementality-check"],
     "search-console": [
         "performance-review",
         "seo-content",
-        "keyword-research",
+        "bm-keyword-research",
         "local-seo-plan",
         "service-area-pages",
         "site-audit",

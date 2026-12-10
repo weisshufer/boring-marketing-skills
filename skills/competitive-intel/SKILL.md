@@ -309,6 +309,6 @@ How: `${CLAUDE_SKILL_DIR}/../start-here/references/taste-loop.md`.
 
 - `/positioning-angles`: the positioning map's saturated/contested/white-space triage is its direct input; pick the angle the category left open (~15 min)
 - `/paid-ads`: counter-position against the over-bought hooks from ad recon (~20 min)
-- `/audience-research`: competitor review complaints found here become VoC mining targets (~20 min)
+- `/bm-audience-research`: competitor review complaints found here become VoC mining targets (~20 min)
 - Schedule the watch: run `/schedule` with the weekly competitor-watch prompt (`automations/routines/weekly-competitor-watch.md` in the library repo) so WATCH mode runs without you (~5 min)
 - After LOCAL mode: `/reviews` to close the review pace gap and answer what's owed (~20 min); `/landing-page` to put the winning promise on the page the ads open (~30 min)
